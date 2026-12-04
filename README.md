@@ -14,4 +14,3 @@ El código está organizado en un notebook de Jupyter (`.ipynb`):
 Los datos experimentales y el código incluidos corresponden al material utilizado para el análisis y la obtención de los resultados presentados en el informe.
 ```[cite: 1, 5, 12]
 
-Solo tenés que hacer clic en el ícono del lápiz sobre el `README.md` en tu repositorio[cite: 12], reemplazar todo el texto por este bloque y guardar los cambios con **Commit changes**.
